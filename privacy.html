@@ -2,31 +2,322 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Privacy Policy - WA Privacy Extension</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - WA Privacy (WhatsApp Web Privacy Extension)</title>
+    <meta name="description" content="Privacy Policy for WA Privacy (formerly Privacy Extension for WhatsApp Web). 100% local, zero data collected, MIT open source Chrome extension with minimal permissions.">
+    <link rel="canonical" href="https://yakunal.github.io/whatsapp-privacy-extension/privacy.html">
+
+    <meta property="og:title" content="Privacy Policy - WA Privacy">
+    <meta property="og:description" content="100% local, zero data collected, MIT open source privacy extension for WhatsApp Web. Inspect every line of code on GitHub.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yakunal.github.io/whatsapp-privacy-extension/privacy.html">
+    <meta property="og:site_name" content="WA Privacy">
+    <meta property="og:image" content="https://yakunal.github.io/whatsapp-privacy-extension/screenshots/1_hero.png">
+
     <style>
-        body { font-family: sans-serif; max-width: 800px; margin: 40px auto; line-height: 1.6; padding: 20px; }
-        h1 { color: #075e54; }
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #263238;
+            background-color: #f4f7f6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            line-height: 1.65;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        nav {
+            background-color: #075e54;
+            padding: 10px 15px;
+            display: grid;
+            grid-template-columns: 1fr auto 1fr;
+            align-items: center;
+        }
+        .nav-placeholder { grid-column: 1; visibility: hidden; }
+        .centered-links {
+            grid-column: 2;
+            justify-self: center;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+        }
+        .centered-links a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.96rem;
+            padding: 7px 12px;
+            border-radius: 6px;
+            transition: background 0.25s;
+        }
+        .centered-links a:hover, .centered-links a.active { background: rgba(255,255,255,0.16); }
+        .theme-btn {
+            grid-column: 3;
+            justify-self: end;
+            background: transparent;
+            border: none;
+            color: #ffffff;
+            width: 26px;
+            height: 26px;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 0;
+        }
+        .theme-btn svg { width: 100%; height: 100%; }
+
+        main {
+            flex: 1;
+            max-width: 820px;
+            width: 100%;
+            margin: 34px auto;
+            padding: 0 20px;
+        }
+        .policy-card {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 36px 40px;
+            box-shadow: 0 8px 24px rgba(11, 20, 26, 0.06);
+            border-top: 5px solid #25d366;
+            transition: background-color 0.3s, box-shadow 0.3s;
+        }
+        h1 {
+            color: #075e54;
+            font-size: 2rem;
+            margin: 0 0 8px;
+        }
+        .meta-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 18px;
+            font-size: 0.9rem;
+            color: #54656f;
+            margin-bottom: 22px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .summary-box {
+            background: #eefbf3;
+            border: 1px solid #bbf7d0;
+            border-left: 4px solid #16a34a;
+            border-radius: 8px;
+            padding: 16px 18px;
+            margin: 18px 0 26px;
+            font-size: 0.96rem;
+        }
+        .summary-box strong { color: #14532d; }
+        h2 {
+            color: #075e54;
+            font-size: 1.25rem;
+            margin: 28px 0 8px;
+        }
+        p, li { color: #37474f; font-size: 0.98rem; }
+        ul { padding-left: 22px; margin: 8px 0 14px; }
+        li { margin-bottom: 6px; }
+        code {
+            background: #edf2f7;
+            color: #0f172a;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 0.9em;
+            font-family: ui-monospace, Consolas, monospace;
+        }
+        a { color: #0e7a6d; }
+        a:hover { text-decoration: underline; }
+        .perm-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 12px 0 18px;
+            font-size: 0.94rem;
+        }
+        .perm-table th, .perm-table td {
+            border: 1px solid #dce5ed;
+            padding: 10px 12px;
+            text-align: left;
+            vertical-align: top;
+        }
+        .perm-table th {
+            background: #f1f5f9;
+            color: #0f172a;
+            font-weight: 700;
+        }
+        .disclaimer {
+            margin-top: 26px;
+            padding-top: 16px;
+            border-top: 1px solid #e2e8f0;
+            font-size: 0.9rem;
+            color: #607d8b;
+        }
+
+        footer {
+            background-color: #1f2933;
+            color: #e4e7eb;
+            padding: 22px 20px;
+            text-align: center;
+            margin-top: auto;
+            font-size: 0.92rem;
+        }
+        .footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px 20px;
+            margin-top: 8px;
+        }
+        footer a {
+            color: #25d366;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        footer a:hover { text-decoration: underline; }
+
+        body.dark-mode { background-color: #121212; color: #e0e0e0; }
+        body.dark-mode nav { background-color: #1e1e1e; }
+        body.dark-mode .policy-card { background-color: #1e1e1e; box-shadow: 0 8px 24px rgba(0,0,0,0.45); }
+        body.dark-mode h1, body.dark-mode h2 { color: #25d366; }
+        body.dark-mode p, body.dark-mode li, body.dark-mode .meta-bar, body.dark-mode .disclaimer { color: #cfd8dc; }
+        body.dark-mode .meta-bar, body.dark-mode .disclaimer { border-color: #333; }
+        body.dark-mode .summary-box { background: #14281d; border-color: #1f5f3b; }
+        body.dark-mode .summary-box strong { color: #86efac; }
+        body.dark-mode code { background: #2c2c2c; color: #f1f5f9; }
+        body.dark-mode .perm-table th { background: #262626; color: #f1f5f9; border-color: #3b3b3b; }
+        body.dark-mode .perm-table td { border-color: #3b3b3b; color: #cfd8dc; }
+        body.dark-mode a { color: #4ade80; }
+        @media (max-width: 640px) {
+            nav { grid-template-columns: 1fr auto; }
+            .nav-placeholder { display: none; }
+            .centered-links { grid-column: 1; justify-self: start; gap: 6px; }
+            .theme-btn { grid-column: 2; }
+            .policy-card { padding: 24px 20px; }
+        }
     </style>
 </head>
 <body>
-    <h1>Privacy Policy</h1>
-    <p><strong>Last Updated: [10/April/2026]</strong></p>
-    
-    <p>The "WA Privacy" Chrome extension was built with your privacy as the absolute priority. This policy outlines how we handle your information.</p>
-    
-    <h3>1. We Do Not Collect Any Data</h3>
-    <p>This extension operates 100% locally on your device. We do not collect, transmit, distribute, or sell any of your personal information, chat history, contacts, or browsing data.</p>
-    
-    <h3>2. Local Storage</h3>
-    <p>The extension uses your browser's local storage (`chrome.storage.local`) purely to save your chosen settings (like blur intensity, timers, and toggles). If you use the WhatsApp Lock feature, your password is mathematically hashed and stored locally on your device. We have no access to this password or any of your settings.</p>
+    <nav aria-label="Main Navigation">
+        <div class="nav-placeholder"></div>
+        <div class="centered-links">
+            <a href="index.html">Home</a>
+            <a href="help.html">Help &amp; FAQ</a>
+            <a href="support.html">Support Us</a>
+            <a href="https://github.com/Yakunal/wa_privacy_extension" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle dark mode">
+            <svg id="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+        </button>
+    </nav>
 
-    <h3>3. Web Access</h3>
-    <p>The extension requires permission to read and alter the WhatsApp Web page (`https://web.whatsapp.com/*`) solely to apply visual blur filters to the screen and intercept local web traffic to hide your online/typing status. None of this data ever leaves your computer.</p>
+    <main>
+        <article class="policy-card">
+            <h1>Privacy Policy</h1>
+            <div class="meta-bar">
+                <span><strong>Extension:</strong> WA Privacy (formerly Privacy Extension for WhatsApp Web)</span>
+                <span><strong>Version:</strong> 2.0.0</span>
+                <span><strong>Last Updated:</strong> December 20, 2026</span>
+                <span><strong>Chrome Web Store ID:</strong> <code>mbbjlemibgmlklcjopkdoocegdgopigf</code></span>
+            </div>
 
-    <h3>4. Changes to this Policy</h3>
-    <p>If we update the extension to require new permissions, we will update this policy accordingly.</p>
+            <div class="summary-box">
+                <strong>Short version:</strong> WA Privacy runs 100% locally inside your browser. It collects <strong>zero bytes of personal data</strong>, contains no ads, no analytics, and no trackers, makes zero remote server requests, and is fully auditable under the MIT License on GitHub.
+            </div>
 
-    <h3>5. Contact</h3>
-    <p>If you have any questions, you can contact the developer via the Chrome Web Store Support tab.</p>
+            <h2>1. Zero Data Collection</h2>
+            <p>We do not collect, transmit, store remotely, distribute, or sell any personal information, WhatsApp messages, contacts, profile pictures, media files, passwords, browsing history, or usage analytics. The extension has no backend server and does not include any third-party tracking scripts or advertising SDKs.</p>
+
+            <h2>2. Local Browser Storage</h2>
+            <p>WA Privacy uses your browser's built-in local storage API (<code>chrome.storage.local</code>) strictly on your device to save:</p>
+            <ul>
+                <li>Your privacy preferences (on/off power state, blur intensity level, individual blur toggles, and idle timer durations).</li>
+                <li>If you enable the optional <strong>Lock WA</strong> password feature, a local cryptographic SHA-256 hash of your chosen password (never the plain-text password).</li>
+            </ul>
+            <p>These values never leave your device, are never synced to any external server, and are automatically removed if you uninstall the extension.</p>
+
+            <h2>3. Exact Extension Permissions (<code>manifest.json</code>)</h2>
+            <p>WA Privacy requests only the minimum permissions needed for its single purpose of adding visual privacy controls to WhatsApp Web:</p>
+            <table class="perm-table">
+                <thead>
+                    <tr>
+                        <th>Permission</th>
+                        <th>Why It Is Used</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><code>storage</code></td>
+                        <td>Saves your local toggles, blur intensity, idle timers, and optional SHA-256 lock hash inside <code>chrome.storage.local</code>.</td>
+                    </tr>
+                    <tr>
+                        <td><code>https://web.whatsapp.com/*</code></td>
+                        <td>Applies local visual CSS blur filters, hover-to-reveal rules, Smart Media Lightbox clarity, whole-screen idle blur, and the local password lock overlay on WhatsApp Web only.</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>WA Privacy does <strong>not</strong> request <code>tabs</code>, <code>activeTab</code>, <code>alarms</code>, <code>cookies</code>, or broad <code>&lt;all_urls&gt;</code> permissions. It does not intercept, modify, or monitor network traffic, and it does not run on any website other than <code>web.whatsapp.com</code>.</p>
+
+            <h2>4. Chrome Web Store Limited Use Commitment</h2>
+            <p>WA Privacy complies with the Chrome Web Store Developer Program Policies and Limited Use requirements:</p>
+            <ul>
+                <li>We do not sell or transfer user data to third parties.</li>
+                <li>We do not use or transfer data for purposes unrelated to the extension's single purpose (visual privacy controls for WhatsApp Web).</li>
+                <li>We do not use or transfer data for advertising, profiling, creditworthiness, or lending purposes.</li>
+            </ul>
+
+            <h2>5. Open Source Verification</h2>
+            <p>WA Privacy is open source under the <a href="https://github.com/Yakunal/wa_privacy_extension/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT License</a>. You can independently inspect every file, including <a href="https://github.com/Yakunal/wa_privacy_extension/blob/main/manifest.json" target="_blank" rel="noopener noreferrer"><code>manifest.json</code></a> and the extension scripts, in the public repository:</p>
+            <p><a href="https://github.com/Yakunal/wa_privacy_extension" target="_blank" rel="noopener noreferrer">https://github.com/Yakunal/wa_privacy_extension</a></p>
+
+            <h2>6. Children's Privacy</h2>
+            <p>Because WA Privacy collects no personal data from any user, it does not knowingly collect information from children under 13 or any other age group.</p>
+
+            <h2>7. Changes to This Policy</h2>
+            <p>If future versions of WA Privacy ever change permissions or local data handling, this policy will be updated on this page with a revised "Last Updated" date prior to release.</p>
+
+            <h2>8. Contact &amp; Official Links</h2>
+            <ul>
+                <li><strong>Bug Reports &amp; Questions:</strong> <a href="https://github.com/Yakunal/wa_privacy_extension/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a></li>
+                <li><strong>Email:</strong> <a href="mailto:kunalshipsstuff@gmail.com">kunalshipsstuff@gmail.com</a></li>
+                <li><strong>Chrome Web Store:</strong> <a href="https://chromewebstore.google.com/detail/mbbjlemibgmlklcjopkdoocegdgopigf" target="_blank" rel="noopener noreferrer">WA Privacy Listing</a></li>
+                <li><strong>Official Website:</strong> <a href="https://yakunal.github.io/whatsapp-privacy-extension/">yakunal.github.io/whatsapp-privacy-extension</a></li>
+            </ul>
+
+            <p class="disclaimer"><strong>Disclaimer:</strong> WA Privacy is an independent open-source project and is not affiliated with, endorsed by, or sponsored by WhatsApp or Meta.</p>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 WA Privacy (MIT Open Source)</p>
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="help.html">Help &amp; FAQ</a>
+            <a href="support.html">Support Us</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="https://github.com/Yakunal/wa_privacy_extension" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://github.com/Yakunal/wa_privacy_extension/issues" target="_blank" rel="noopener noreferrer">Report a Bug</a>
+            <a href="https://chromewebstore.google.com/detail/mbbjlemibgmlklcjopkdoocegdgopigf" target="_blank" rel="noopener noreferrer">Chrome Web Store</a>
+        </div>
+    </footer>
+
+    <script>
+        const toggleButton = document.getElementById('theme-toggle');
+        const moonSVG = '<svg id="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>';
+        const sunSVG = '<svg id="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>';
+
+        if (localStorage.getItem('theme') === 'dark') {
+            document.body.classList.add('dark-mode');
+            toggleButton.innerHTML = sunSVG;
+        }
+        toggleButton.addEventListener('click', () => {
+            document.body.classList.toggle('dark-mode');
+            const theme = document.body.classList.contains('dark-mode') ? 'dark' : 'light';
+            toggleButton.innerHTML = theme === 'dark' ? sunSVG : moonSVG;
+            localStorage.setItem('theme', theme);
+        });
+    </script>
 </body>
 </html>

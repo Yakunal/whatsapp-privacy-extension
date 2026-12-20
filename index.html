@@ -4,27 +4,140 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="google-site-verification" content="mtaTmjb4px3Ec03E8V0lNO-ZoKMHvX_UlgVd6WvJ7Ug" />
-    <title>WhatsApp Privacy Extension - Blur & Lock WhatsApp Web</title>
-    <meta name="description" content="Take control of your WhatsApp Web privacy. Blur messages, hide profile pictures, and lock your screen instantly with this free Chrome extension.">
-    <meta name="keywords" content="WhatsApp privacy, WhatsApp Web blur, lock WhatsApp, hide WhatsApp messages, secure WhatsApp Chrome extension, privacy tool">
-    <meta name="author" content="WhatsApp Privacy Extension">
-    
-    <meta property="og:title" content="WhatsApp Privacy Extension - Blur & Lock WhatsApp Web">
-    <meta property="og:description" content="Take control of your WhatsApp Web privacy. Blur messages, hide profile pictures, and lock your screen instantly with this free Chrome extension.">
+    <title>WA Privacy: Blur &amp; Chat Lock for WhatsApp Web (Free, Open Source)</title>
+    <meta name="description" content="WA Privacy (formerly Privacy Extension for WhatsApp Web) is a 100% free, ad-free, MIT open source Chrome extension. Blur chats, profile photos, Status thumbnails, media, and typing box, or lock WhatsApp Web with a local password.">
+    <meta name="keywords" content="WA Privacy, WhatsApp Web privacy extension, blur WhatsApp Web, lock WhatsApp Web password, hide WhatsApp messages, open source WhatsApp privacy, Privacy Extension for WhatsApp Web">
+    <meta name="author" content="Yakunal">
+    <link rel="canonical" href="https://yakunal.github.io/whatsapp-privacy-extension/">
+
+    <meta property="og:title" content="WA Privacy: Blur &amp; Chat Lock for WhatsApp Web (Free, Open Source)">
+    <meta property="og:description" content="100% free, no ads, MIT open source. Blur WhatsApp Web chats, photos, Status, media, and typing box. Hover to reveal, local SHA-256 password lock, zero tracking.">
     <meta property="og:type" content="website">
-    <meta property="og:image" content="logo.png">
+    <meta property="og:url" content="https://yakunal.github.io/whatsapp-privacy-extension/">
+    <meta property="og:site_name" content="WA Privacy">
+    <meta property="og:image" content="https://yakunal.github.io/whatsapp-privacy-extension/screenshots/1_hero.png">
+    <meta property="og:image:alt" content="WA Privacy blurring WhatsApp Web chats and revealing one hovered message">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="WA Privacy: Blur &amp; Chat Lock for WhatsApp Web">
+    <meta name="twitter:description" content="Free, ad-free, MIT open source Chrome extension. Blur chats, photos, media &amp; typing box, hover to unblur, or lock with Ctrl+Shift+L.">
+    <meta name="twitter:image" content="https://yakunal.github.io/whatsapp-privacy-extension/screenshots/1_hero.png">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "@id": "https://yakunal.github.io/whatsapp-privacy-extension/#software",
+          "name": "WA Privacy",
+          "alternateName": [
+            "Privacy Extension for WhatsApp Web",
+            "WhatsApp Privacy Extension",
+            "WA Privacy: Blur & Chat Lock for WhatsApp Web"
+          ],
+          "softwareVersion": "2.0.0",
+          "operatingSystem": "Chrome, Microsoft Edge, Brave, Opera, Chromium",
+          "applicationCategory": "BrowserApplication",
+          "applicationSubCategory": "Privacy & Security",
+          "description": "100% free, ad-free, MIT open source privacy extension for WhatsApp Web. Blur chats, profile photos, Status thumbnails, media previews, and the typing box by default, hover to reveal anything instantly, or lock WhatsApp Web with a local SHA-256 password.",
+          "url": "https://yakunal.github.io/whatsapp-privacy-extension/",
+          "installUrl": "https://chromewebstore.google.com/detail/mbbjlemibgmlklcjopkdoocegdgopigf",
+          "downloadUrl": "https://chromewebstore.google.com/detail/mbbjlemibgmlklcjopkdoocegdgopigf",
+          "codeRepository": "https://github.com/Yakunal/wa_privacy_extension",
+          "license": "https://opensource.org/license/mit",
+          "isAccessibleForFree": true,
+          "inLanguage": "en",
+          "screenshot": [
+            "https://yakunal.github.io/whatsapp-privacy-extension/screenshots/1_hero.png",
+            "https://yakunal.github.io/whatsapp-privacy-extension/screenshots/2_extension_ui.png"
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "Yakunal",
+            "url": "https://github.com/Yakunal"
+          },
+          "sameAs": [
+            "https://chromewebstore.google.com/detail/mbbjlemibgmlklcjopkdoocegdgopigf",
+            "https://github.com/Yakunal/wa_privacy_extension"
+          ],
+          "featureList": [
+            "Hover to reveal blurred chats, photos, names, and media",
+            "Independent toggles for profile photos, Status tab thumbnails, names, last message previews, in-chat messages, media previews, and typing box",
+            "Smart Media Lightbox opens blurred thumbnails sharp in full screen",
+            "Live blur intensity slider from 0 to 10",
+            "Whole-screen idle blur after 5 seconds or custom timer",
+            "Local SHA-256 password lock with Ctrl+Shift+L shortcut and auto-lock timer",
+            "66 built-in languages with automatic browser detection and RTL support",
+            "100% local, zero data collected, MIT open source"
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Is WA Privacy really free and open source?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. All extension source code is publicly auditable under the MIT License on GitHub at github.com/Yakunal/wa_privacy_extension with no ads, no subscriptions, and no paid Pro tier."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does WA Privacy read or upload my chats or password?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. WA Privacy runs 100% locally in your browser using CSS blur rules and requests only storage and https://web.whatsapp.com/*. Your optional lock password is stored locally as a SHA-256 hash only and never leaves your device."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I lock WhatsApp Web quickly?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Enable Lock WA in the popup, set a password, then press Ctrl+Shift+L anytime or turn on Lock After Inactivity for automatic locking after 1 to 60 minutes."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does WA Privacy work on Microsoft Edge, Brave, and other browsers?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. WA Privacy is a Manifest V3 Chromium extension that works on Google Chrome, Microsoft Edge, Brave, Opera, and Vivaldi."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does it support my language automatically?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. WA Privacy includes 66 built-in languages with automatic browser language detection, including English, Indonesian, Portuguese, Spanish, Arabic, Hindi, Turkish, German, French, and RTL support."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
 
     <style>
+        * { box-sizing: border-box; }
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             margin: 0;
             padding: 0;
-            color: #333;
-            background-color: #f9f9f9;
+            color: #263238;
+            background-color: #f4f7f6;
             text-align: center;
             transition: background-color 0.3s, color 0.3s;
         }
-        
+
         nav {
             background-color: #075e54;
             padding: 10px 15px;
@@ -32,41 +145,33 @@
             grid-template-columns: 1fr auto 1fr;
             align-items: center;
         }
-
-        .nav-placeholder {
-            grid-column: 1;
-            visibility: hidden;
-        }
-
+        .nav-placeholder { grid-column: 1; visibility: hidden; }
         .centered-links {
             grid-column: 2;
             justify-self: center;
             display: flex;
-            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
         }
-
         .centered-links a {
             color: white;
             text-decoration: none;
-            font-weight: bold;
-            font-size: 1rem;
-            padding: 8px 12px;
-            border-radius: 4px;
-            transition: background 0.3s;
+            font-weight: 600;
+            font-size: 0.96rem;
+            padding: 7px 12px;
+            border-radius: 6px;
+            transition: background 0.25s;
         }
-
-        .centered-links a:hover {
-            background: rgba(255,255,255,0.1);
-        }
-
+        .centered-links a:hover { background: rgba(255,255,255,0.16); }
         .theme-btn {
             grid-column: 3;
             justify-self: end;
             background: transparent;
             border: none;
             color: white;
-            width: 28px;
-            height: 28px;
+            width: 26px;
+            height: 26px;
             cursor: pointer;
             display: flex;
             justify-content: center;
@@ -74,89 +179,141 @@
             transition: transform 0.2s ease, opacity 0.2s ease;
             padding: 0;
         }
-
-        .theme-btn:hover {
-            transform: scale(1.1);
-            opacity: 0.8;
-        }
-
-        .theme-btn svg {
-            width: 100%;
-            height: 100%;
-        }
+        .theme-btn:hover { transform: scale(1.1); opacity: 0.85; }
+        .theme-btn svg { width: 100%; height: 100%; }
 
         header {
-            padding: 30px 20px 10px;
-            background-color: #fff;
-            border-bottom: 1px solid #ddd;
-            transition: background-color 0.3s, border-color 0.3s;
+            padding: 36px 20px 30px;
+            background: radial-gradient(circle at 80% 18%, #e2faec 0%, #f5fcf8 50%, #ffffff 100%);
+            border-bottom: 1px solid #dde6e1;
+            transition: background 0.3s, border-color 0.3s;
         }
         .app-logo {
-            width: 120px;
-            height: 120px;
-            border-radius: 25px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-            margin-bottom: 15px;
+            width: 96px;
+            height: 96px;
+            border-radius: 22px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+            margin-bottom: 12px;
         }
         h1 {
-            color: #128c7e;
+            color: #0b141a;
             font-size: 2.5rem;
-            margin-top: 0;
-            margin-bottom: 10px;
+            margin: 0;
+            letter-spacing: -0.02em;
         }
-        .ui-preview {
-            max-width: 800px;
-            margin: 10px auto 0;
+        .former-name {
+            margin: 6px 0 10px;
+            font-size: 0.96rem;
+            color: #54656f;
         }
-        .ui-preview img {
-            max-width: 100%;
-            border-radius: 8px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+        .tagline {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #128c7e;
+            margin: 0 0 16px;
         }
-        
-        /* --- STORY INTRO STYLES --- */
+        .trust-pills {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            max-width: 960px;
+            margin: 0 auto 22px;
+        }
+        .pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: #ffffff;
+            border: 1px solid #cfe7d9;
+            color: #0f5132;
+            font-size: 0.88rem;
+            font-weight: 700;
+            padding: 6px 13px;
+            border-radius: 999px;
+            text-decoration: none;
+            box-shadow: 0 2px 6px rgba(11,20,26,0.05);
+        }
+        .pill-gh {
+            background: #24292f;
+            border-color: #30363d;
+            color: #f8fafc;
+        }
+        .pill-gh:hover { background: #161b22; }
         .story-section {
-            max-width: 650px;
-            margin: 0 auto 30px;
-            padding: 0 20px;
-            font-size: 1.15rem;
-            line-height: 1.7;
-            color: #555;
-            transition: color 0.3s;
+            max-width: 680px;
+            margin: 0 auto 24px;
+            padding: 0 10px;
+            font-size: 1.06rem;
+            line-height: 1.65;
+            color: #455a64;
+        }
+        .preview-grid {
+            max-width: 980px;
+            margin: 22px auto 0;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+            padding: 0 10px;
+        }
+        .preview-grid img {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            border: 1px solid rgba(15,23,42,0.08);
+            box-shadow: 0 12px 28px rgba(11,20,26,0.12);
+            display: block;
         }
 
         .mid-section {
-            padding: 40px 20px;
+            padding: 36px 20px;
             background-color: #e5ddd5;
             transition: background-color 0.3s;
         }
-        
+        .mid-section h2 { margin-top: 0; color: #0b141a; }
+        .cta-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 16px;
+            margin-top: 14px;
+        }
         .chrome-image-link {
-            display: inline-block;
-            transition: transform 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            background: #ffffff;
+            padding: 4px 10px;
+            border-radius: 10px;
+            box-shadow: 0 6px 16px rgba(15,23,42,0.12);
+            transition: transform 0.25s ease;
             text-decoration: none;
         }
-
-        .chrome-image-link img {
-            max-width: 320px;
-            height: auto;
-            border-radius: 8px;
+        .chrome-image-link img { max-width: 240px; height: 48px; width: auto; display: block; object-fit: contain; }
+        .chrome-image-link:hover { transform: translateY(-2px); }
+        .gh-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            height: 56px;
+            background: #24292f;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1rem;
+            padding: 0 24px;
+            border-radius: 10px;
+            box-shadow: 0 6px 16px rgba(15,23,42,0.2);
+            transition: transform 0.2s, background 0.2s;
         }
+        .gh-btn:hover { background: #161b22; transform: translateY(-2px); }
 
-        .chrome-image-link:hover {
-            transform: scale(1.03);
-        }
-
-        /* --- HOW-TO GUIDE STYLES --- */
         .how-to-section {
-            padding: 40px 20px;
-            max-width: 900px;
+            padding: 42px 20px;
+            max-width: 960px;
             margin: 0 auto;
         }
-        .how-to-section h2 {
-            color: #075e54;
-            margin-bottom: 30px;
-        }
+        .how-to-section h2 { color: #075e54; margin-bottom: 26px; }
         .steps-container {
             display: flex;
             flex-wrap: wrap;
@@ -165,107 +322,128 @@
         }
         .step-card {
             background: #fff;
-            padding: 25px;
+            padding: 24px;
             border-radius: 10px;
             flex: 1;
             min-width: 250px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
             border-top: 4px solid #25d366;
-            transition: background-color 0.3s, transform 0.3s ease;
+            transition: background-color 0.3s, transform 0.25s ease;
         }
-        .step-card:hover {
-            transform: translateY(-5px);
-        }
+        .step-card:hover { transform: translateY(-4px); }
         .step-icon {
-            font-size: 2.5rem;
-            margin-bottom: 15px;
-            display: inline-block;
+            width: 52px;
+            height: 52px;
+            margin: 0 auto 12px;
+            border-radius: 14px;
+            background: #dcfce7;
+            color: #15803d;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
-        
-        /* Pin Animation */
-        @keyframes pinPulse {
-            0% { transform: scale(1) rotate(0deg); }
-            50% { transform: scale(1.2) rotate(15deg); }
-            100% { transform: scale(1) rotate(0deg); }
-        }
-        .anim-pin {
-            animation: pinPulse 2s infinite ease-in-out;
-        }
+        body.dark-mode .step-icon { background: #14281d; color: #4ade80; }
 
-        .features-section {
-            padding: 40px 20px;
-            background-color: #fff;
-            max-width: 800px;
-            margin: 0 auto;
+        .features-section, .trust-section, .faq-section {
+            padding: 36px 24px;
+            max-width: 860px;
+            margin: 0 auto 22px;
             text-align: left;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 14px rgba(11,20,26,0.05);
             transition: background-color 0.3s;
         }
-        .features-section h2 {
+        .features-section h2, .trust-section h2, .faq-section h2 {
             text-align: center;
             color: #075e54;
+            margin-top: 0;
             margin-bottom: 20px;
         }
-        .features-list {
-            list-style-type: none;
-            padding: 0;
-        }
+        .features-list { list-style: none; padding: 0; margin: 0; }
         .features-list li {
-            background: #f1f1f1;
+            background: #f4f7f6;
             margin: 10px 0;
-            padding: 15px;
-            border-radius: 5px;
-            font-size: 1.1rem;
-            border-left: 5px solid #25d366;
-            transition: background-color 0.3s, color 0.3s;
+            padding: 13px 16px;
+            border-radius: 6px;
+            font-size: 1rem;
+            border-left: 4px solid #25d366;
         }
+        code {
+            background: #e2e8f0;
+            color: #0f172a;
+            padding: 1px 6px;
+            border-radius: 4px;
+            font-size: 0.9em;
+            font-family: ui-monospace, Consolas, monospace;
+        }
+        .trust-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 18px;
+        }
+        .trust-links a {
+            display: inline-block;
+            padding: 9px 16px;
+            border-radius: 8px;
+            border: 1px solid #16a34a;
+            color: #075e54;
+            font-weight: 700;
+            text-decoration: none;
+            font-size: 0.94rem;
+        }
+        .trust-links a:hover { background: #dcfce7; }
+        .faq-item {
+            padding: 14px 0;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .faq-item:last-child { border-bottom: none; }
+        .faq-item h3 { margin: 0 0 6px; color: #075e54; font-size: 1.06rem; }
+        .faq-item p { margin: 0; color: #455a64; line-height: 1.6; }
+
         footer {
-            background-color: #333;
-            color: white;
-            padding: 20px;
-            margin-top: 40px;
+            background-color: #1f2933;
+            color: #e4e7eb;
+            padding: 24px 20px;
+            margin-top: 30px;
+            font-size: 0.92rem;
         }
+        .footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px 20px;
+            margin: 10px 0;
+        }
+        footer a { color: #25d366; text-decoration: none; font-weight: 600; }
+        footer a:hover { text-decoration: underline; }
+        .disclaimer-foot { font-size: 0.84rem; color: #9aa5b1; max-width: 720px; margin: 10px auto 0; }
 
-        /* --- DARK MODE STYLES --- */
-        body.dark-mode {
-            background-color: #121212;
-            color: #e0e0e0;
-        }
-        
-        body.dark-mode nav {
-            background-color: #1e1e1e;
-        }
+        /* Dark Mode */
+        body.dark-mode { background-color: #121212; color: #e0e0e0; }
+        body.dark-mode nav { background-color: #1e1e1e; }
+        body.dark-mode header { background: #1a1f1c; border-bottom-color: #2f3a34; }
+        body.dark-mode h1, body.dark-mode .mid-section h2 { color: #f1f5f9; }
+        body.dark-mode .former-name, body.dark-mode .story-section, body.dark-mode .faq-item p { color: #cbd5e1; }
+        body.dark-mode .pill { background: #1e2d24; border-color: #2c5b3f; color: #86efac; }
+        body.dark-mode .pill-gh { background: #24292f; border-color: #444c56; color: #f8fafc; }
+        body.dark-mode .mid-section { background-color: #262626; }
+        body.dark-mode .step-card, body.dark-mode .features-section, body.dark-mode .trust-section, body.dark-mode .faq-section { background-color: #1e1e1e; }
+        body.dark-mode .features-list li { background: #282828; color: #e0e0e0; }
+        body.dark-mode .how-to-section h2, body.dark-mode .features-section h2, body.dark-mode .trust-section h2, body.dark-mode .faq-section h2, body.dark-mode .faq-item h3 { color: #25d366; }
+        body.dark-mode code { background: #2e2e2e; color: #f1f5f9; }
+        body.dark-mode .faq-item { border-color: #333; }
+        body.dark-mode .trust-links a { color: #4ade80; border-color: #22c55e; }
+        body.dark-mode .trust-links a:hover { background: #14281d; }
 
-        body.dark-mode header {
-            background-color: #1e1e1e;
-            border-bottom: 1px solid #333;
-        }
-        
-        body.dark-mode .story-section {
-            color: #ccc;
-        }
-        
-        body.dark-mode .mid-section {
-            background-color: #2c2c2c;
-        }
-        
-        body.dark-mode .step-card {
-            background-color: #1e1e1e;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.4);
-        }
-
-        body.dark-mode .features-section {
-            background-color: #121212;
-        }
-        body.dark-mode .features-list li {
-            background: #2a2a2a;
-            color: #e0e0e0;
-        }
-        /* --- PIN TOOLTIP STYLES (Two-Step) --- */
+        /* Two-step pin popup */
         .pin-tooltip-container {
             position: fixed;
-            top: 20px;
-            right: 4%;
-            max-width: 360px;
+            top: 66px;
+            right: 20px;
+            max-width: 340px;
             background-color: #128c7e;
             color: white;
             padding: 14px 18px;
@@ -276,20 +454,10 @@
             gap: 12px;
             z-index: 9999;
             animation: floatUp 2s infinite ease-in-out;
-            font-family: sans-serif;
-            transition: opacity 0.3s ease, transform 0.3s ease;
+            text-align: left;
         }
-
-        .pin-tooltip-container.hidden {
-            display: none;
-        }
-
-        .pin-step-header {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
+        .pin-tooltip-container.hidden { display: none; }
+        .pin-step-header { display: flex; align-items: center; gap: 10px; }
         .pin-step-badge {
             background: rgba(255,255,255,0.25);
             font-size: 0.7rem;
@@ -300,56 +468,21 @@
             white-space: nowrap;
             flex-shrink: 0;
         }
-
-        .pin-text {
-            font-weight: 600;
-            font-size: 0.95rem;
-            margin: 0;
-            line-height: 1.5;
-            flex: 1;
-        }
-
-        .pin-actions {
-            display: flex;
-            justify-content: flex-end;
-            gap: 8px;
-        }
-
-        .pin-progress {
-            display: flex;
-            gap: 5px;
-            align-items: center;
-            flex: 1;
-        }
-
-        .pin-dot {
-            width: 7px;
-            height: 7px;
-            border-radius: 50%;
-            background: rgba(255,255,255,0.35);
-            transition: background 0.3s;
-        }
-        .pin-dot.active {
-            background: white;
-        }
-
+        .pin-text { font-weight: 600; font-size: 0.94rem; margin: 0; line-height: 1.45; flex: 1; }
+        .pin-actions { display: flex; justify-content: flex-end; gap: 8px; align-items: center; }
+        .pin-progress { display: flex; gap: 5px; align-items: center; flex: 1; }
+        .pin-dot { width: 7px; height: 7px; border-radius: 50%; background: rgba(255,255,255,0.35); }
+        .pin-dot.active { background: white; }
         .close-btn {
-            background: rgba(0, 0, 0, 0.15);
+            background: rgba(0,0,0,0.18);
             border: none;
             color: white;
             font-size: 0.85rem;
             font-weight: bold;
             cursor: pointer;
-            padding: 8px 14px;
+            padding: 7px 14px;
             border-radius: 6px;
-            transition: background 0.2s;
-            white-space: nowrap;
         }
-
-        .close-btn:hover {
-            background: rgba(0, 0, 0, 0.3);
-        }
-
         .next-btn {
             background: white;
             border: none;
@@ -357,83 +490,66 @@
             font-size: 0.85rem;
             font-weight: 800;
             cursor: pointer;
-            padding: 8px 14px;
+            padding: 7px 14px;
             border-radius: 6px;
-            transition: background 0.2s, transform 0.1s;
-            white-space: nowrap;
         }
-
-        .next-btn:hover {
-            background: #e0f5f2;
-            transform: scale(1.03);
-        }
-
-        .icon-svg {
-            flex-shrink: 0;
-        }
-
         @keyframes floatUp {
             0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-7px); }
+            50% { transform: translateY(-6px); }
+        }
+        @media (max-width: 760px) {
+            nav { grid-template-columns: 1fr auto; }
+            .nav-placeholder { display: none; }
+            .centered-links { grid-column: 1; justify-self: start; gap: 6px; }
+            .theme-btn { grid-column: 2; }
+            .preview-grid { grid-template-columns: 1fr; }
+            h1 { font-size: 2rem; }
+            .features-section, .trust-section, .faq-section { margin: 0 12px 18px; }
         }
     </style>
 </head>
 <body>
-    <!-- Step 1 Popup -->
     <div id="pin-step-1" class="pin-tooltip-container">
         <div class="pin-step-header">
             <span class="pin-step-badge">STEP 1 OF 2</span>
             <p class="pin-text">
                 Click the
-                <!-- Chrome Extensions puzzle piece icon (exact shape) -->
-                <svg style="vertical-align:middle; margin:0 4px;" width="20" height="20" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+                <svg style="vertical-align:middle; margin:0 3px;" width="18" height="18" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
                     <path d="M20.5 11H19V7c0-1.1-.9-2-2-2h-4V3.5C13 2.12 11.88 1 10.5 1S8 2.12 8 3.5V5H4c-1.1 0-1.99.9-1.99 2v3.8H3.5c1.49 0 2.7 1.21 2.7 2.7s-1.21 2.7-2.7 2.7H2V20c0 1.1.9 2 2 2h3.8v-1.5c0-1.49 1.21-2.7 2.7-2.7 1.49 0 2.7 1.21 2.7 2.7V22H17c1.1 0 2-.9 2-2v-4h1.5c1.38 0 2.5-1.12 2.5-2.5S21.88 11 20.5 11z"/>
                 </svg>
                 <strong>Extensions</strong> icon in your Chrome toolbar
             </p>
         </div>
         <div class="pin-actions">
-            <div class="pin-progress">
-                <div class="pin-dot active"></div>
-                <div class="pin-dot"></div>
-            </div>
-            <button class="next-btn" onclick="goToPinStep2()">Next →</button>
+            <div class="pin-progress"><div class="pin-dot active"></div><div class="pin-dot"></div></div>
+            <button class="next-btn" onclick="goToPinStep2()">Next &rarr;</button>
         </div>
     </div>
 
-    <!-- Step 2 Popup -->
     <div id="pin-step-2" class="pin-tooltip-container hidden">
         <div class="pin-step-header">
             <span class="pin-step-badge">STEP 2 OF 2</span>
             <p class="pin-text">
-                Now click the
-                <!-- Pin / thumbtack icon -->
-                <svg style="vertical-align:middle; margin:0 3px;" width="17" height="17" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M17 1H7a1 1 0 0 0 0 2h1v6.764l-1.894 3.789A1 1 0 0 0 7 15h4v6a1 1 0 0 0 2 0v-6h4a1 1 0 0 0 .894-1.447L16 9.764V3h1a1 1 0 0 0 0-2z"/>
-                </svg>
-                <strong>pin icon</strong> next to
-                <img src="logo.png" alt="WA Privacy logo" style="width:18px;height:18px;border-radius:4px;vertical-align:middle;margin:0 3px;">
-                <em>Privacy Extension</em> to pin it!
+                Click the <strong>pin icon</strong> next to
+                <img src="logo.png" alt="WA Privacy icon" style="width:18px;height:18px;border-radius:4px;vertical-align:middle;margin:0 3px;">
+                <em>WA Privacy</em> for 1-click access!
             </p>
         </div>
         <div class="pin-actions">
-            <div class="pin-progress">
-                <div class="pin-dot"></div>
-                <div class="pin-dot active"></div>
-            </div>
-            <button class="close-btn" onclick="document.getElementById('pin-step-2').classList.add('hidden')">Got it ✓</button>
+            <div class="pin-progress"><div class="pin-dot"></div><div class="pin-dot active"></div></div>
+            <button class="close-btn" onclick="document.getElementById('pin-step-2').classList.add('hidden')">Got it &#10003;</button>
         </div>
     </div>
 
     <nav aria-label="Main Navigation">
         <div class="nav-placeholder"></div>
-        
-    <div class="centered-links">
+        <div class="centered-links">
             <a href="index.html">Home</a>
+            <a href="help.html">Help &amp; FAQ</a>
             <a href="support.html">Support Us</a>
-            <a href="help.html">Help & FAQ</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="https://github.com/Yakunal/wa_privacy_extension" target="_blank" rel="noopener noreferrer">GitHub</a>
         </div>
-        
         <button id="theme-toggle" class="theme-btn" aria-label="Toggle dark mode">
             <svg id="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
@@ -443,96 +559,147 @@
 
     <main>
         <header>
-            <img src="logo.png" alt="WhatsApp Privacy Extension App Logo" class="app-logo">
-            <h1>WhatsApp Privacy Extension</h1>
-            <h4>Take control of your messaging privacy instantly.</h4>
+            <img src="logo.png" alt="WA Privacy logo" class="app-logo">
+            <h1>WA Privacy</h1>
+            <p class="former-name">(formerly Privacy Extension for WhatsApp Web)</p>
+            <p class="tagline">Blur &amp; Chat Lock for WhatsApp Web. Free, Ad-Free, MIT Open Source.</p>
 
-            <div class="story-section" style="margin: 18px auto 10px;">
-                <p><strong>You know the feeling.</strong> You're sitting in a crowded lecture hall, a busy cafe, or an office. You open WhatsApp Web, and suddenly you feel eyes on your screen. We built this tool so you can message in public without the paranoia. Secure your screen from shoulder-surfers and take back your privacy.</p>
+            <div class="trust-pills">
+                <a class="pill pill-gh" href="https://github.com/Yakunal/wa_privacy_extension" target="_blank" rel="noopener noreferrer">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+                    MIT Open Source &bull; GitHub
+                </a>
+                <span class="pill">100% Free Forever</span>
+                <span class="pill">Zero Data Collected</span>
+                <span class="pill">66 Languages</span>
+                <span class="pill">Chrome &amp; Edge</span>
             </div>
-            
-            <div class="ui-preview">
-                <img src="extension-ui.png" width="300" height="500" alt="Screenshot showing the WhatsApp Privacy Extension blurring interface">
+
+            <div class="story-section">
+                <p>Built for open offices, coworking spaces, libraries, classrooms, and live screen sharing. WA Privacy hides sensitive WhatsApp Web chats, profile photos, Status thumbnails, media, and your typing box by default, then reveals any item instantly when you hover over it.</p>
+            </div>
+
+            <div class="preview-grid">
+                <img src="screenshots/1_hero.png" width="1280" height="800" alt="WA Privacy blurring WhatsApp Web chats and revealing one hovered message">
+                <img src="screenshots/2_extension_ui.png" width="1280" height="800" loading="lazy" alt="WA Privacy v2.0.0 popup controls with blur intensity slider, toggles, idle blur, and password lock">
             </div>
         </header>
 
         <section class="mid-section">
-            <h2>Ready to enhance your privacy? Click Below To Get It!</h2>
-            <a href="https://chromewebstore.google.com/detail/privacy-extension-for-wha/mbbjlemibgmlklcjopkdoocegdgopigf" class="chrome-image-link" aria-label="Download the WhatsApp Privacy Extension from the Chrome Web Store">
-                <img src="getonchrome.png" alt="Available in the Chrome Web Store Badge">
-            </a>
+            <h2>Install WA Privacy or Inspect the Source Code</h2>
+            <div class="cta-row">
+                <a href="https://chromewebstore.google.com/detail/mbbjlemibgmlklcjopkdoocegdgopigf" class="chrome-image-link" aria-label="Install WA Privacy from the Chrome Web Store">
+                    <img src="getonchrome.png" alt="Available in the Chrome Web Store">
+                </a>
+                <a href="https://github.com/Yakunal/wa_privacy_extension" target="_blank" rel="noopener noreferrer" class="gh-btn">
+                    <svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+                    View Source on GitHub
+                </a>
+            </div>
         </section>
 
         <section class="how-to-section">
             <h2>How to Get Started</h2>
             <div class="steps-container">
                 <div class="step-card">
-                    <div class="step-icon anim-pin">📌</div>
-                    <h3>1. Install & Pin</h3>
-                    <p>Add it to Chrome, click the puzzle piece icon 🧩, and <strong>pin</strong> the extension to your toolbar for instant access.</p>
+                    <div class="step-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 17v5"/><path d="M9 10.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24V16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V7a1 1 0 0 1 1-1 2 2 0 0 0 0-4H8a2 2 0 0 0 0 4 1 1 0 0 1 1 1z"/></svg></div>
+                    <h3>1. Install &amp; Pin</h3>
+                    <p>Add WA Privacy from the Chrome Web Store, click the puzzle icon, and pin it to your browser toolbar.</p>
                 </div>
                 <div class="step-card">
-                    <div class="step-icon">🎛️</div>
-                    <h3>2. Adjust Settings</h3>
-                    <p>Click our green icon to toggle the blur intensity, hide profile pictures, and set your lock screen timer.</p>
+                    <div class="step-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="8" x2="20" y2="8"/><circle cx="14" cy="8" r="2.5" fill="currentColor"/><line x1="4" y1="16" x2="20" y2="16"/><circle cx="9" cy="16" r="2.5" fill="currentColor"/></svg></div>
+                    <h3>2. Customize Toggles</h3>
+                    <p>Adjust blur intensity (0 to 10), choose what to hide, or set idle blur and password lock timers.</p>
                 </div>
                 <div class="step-card">
-                    <div class="step-icon">🖱️</div>
+                    <div class="step-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3l14 9-6.5 1.8L9 20z"/></svg></div>
                     <h3>3. Hover to Read</h3>
-                    <p>Your screen is now secure! Simply hover your mouse cursor over any blurred text or image to instantly reveal it.</p>
+                    <p>Everything stays blurred by default. Point your cursor at any message, photo, or name to reveal it immediately.</p>
                 </div>
             </div>
         </section>
 
         <section class="features-section">
-            <h2>Extension Features</h2>
+            <h2>Key Features (v2.0.0)</h2>
             <ul class="features-list">
-                <li><strong>100% Local:</strong> Lightweight, secure, and runs locally on your browser without sending your data anywhere.</li>
-                <li><strong>Quick Toggle:</strong> Seamlessly turn privacy mode on or off instantly with a single click.</li>
-                <li><strong>Lock WhatsApp:</strong> Add an extra PIN or password to secure your entire WhatsApp Web session from unauthorized access.</li>
-                <li><strong>Hover to Unblur:</strong> Instantly reveal blurred content by simply hovering your mouse, keeping the rest blurred.</li>
-                <li><strong>Hide Profile Pictures And Groups:</strong> Blur or hide profile pictures and contact names for shoulder-surfing protection.</li>
+                <li><strong>Hover to Reveal:</strong> Messages, names, photos, and media stay blurred until you hover over them.</li>
+                <li><strong>7 Independent Blur Toggles:</strong> Separately hide profile pictures (including Status tab thumbnails), contact/group names, last message previews, in-chat messages, media previews, and the compose/typing box.</li>
+                <li><strong>Smart Media Lightbox:</strong> Blurred media thumbnails stay sharp when opened full-screen.</li>
+                <li><strong>Live Blur Intensity (0 to 10):</strong> Dial from subtle haze to full mask without refreshing WhatsApp Web.</li>
+                <li><strong>Whole-Screen Idle Blur:</strong> Automatically blurs all of WhatsApp Web after 5 seconds (or a custom interval) away.</li>
+                <li><strong>Local Password Lock (<code>Ctrl+Shift+L</code>):</strong> Lock manually or auto-lock after 1 to 60 minutes idle. Passwords are stored locally as a SHA-256 hash only.</li>
+                <li><strong>66 Built-In Languages:</strong> Auto-matches your browser language, including English, Indonesian, Portuguese, Spanish, Arabic, Hindi, Turkish, German, French, and RTL scripts.</li>
+                <li><strong>Light &amp; Dark Mode Ready:</strong> Clean popup and overlays matching both WhatsApp Web themes.</li>
             </ul>
+        </section>
+
+        <section class="trust-section">
+            <h2>Open Source &amp; Zero Data Guarantee</h2>
+            <p style="text-align:center; max-width:680px; margin:0 auto;">Unlike paid blur extensions or closed-source trackers, WA Privacy is licensed under the MIT License and requests only <code>storage</code> and <code>https://web.whatsapp.com/*</code> in <code>manifest.json</code>. Zero data is collected, and zero remote requests are made.</p>
+            <div class="trust-links">
+                <a href="https://github.com/Yakunal/wa_privacy_extension" target="_blank" rel="noopener noreferrer">Source Code (GitHub)</a>
+                <a href="https://github.com/Yakunal/wa_privacy_extension/blob/main/manifest.json" target="_blank" rel="noopener noreferrer">Inspect manifest.json</a>
+                <a href="privacy.html">Read Privacy Policy</a>
+                <a href="https://github.com/Yakunal/wa_privacy_extension/issues" target="_blank" rel="noopener noreferrer">Report a Bug</a>
+            </div>
+        </section>
+
+        <section class="faq-section">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-item">
+                <h3>Is WA Privacy really free and open source?</h3>
+                <p>Yes. All extension source code is publicly auditable under the MIT License on GitHub at <a href="https://github.com/Yakunal/wa_privacy_extension" target="_blank" rel="noopener noreferrer">github.com/Yakunal/wa_privacy_extension</a> with no ads, no subscriptions, and no paid Pro tier.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Does WA Privacy read or upload my chats or password?</h3>
+                <p>No. WA Privacy runs 100% locally in your browser using CSS blur rules and requests only <code>storage</code> and <code>https://web.whatsapp.com/*</code>. Your optional lock password is stored locally as a SHA-256 hash only and never leaves your device.</p>
+            </div>
+            <div class="faq-item">
+                <h3>How do I lock WhatsApp Web quickly?</h3>
+                <p>Enable <strong>Lock WA</strong> in the popup, set a password, then press <code>Ctrl+Shift+L</code> anytime or turn on <strong>Lock After Inactivity</strong> for automatic locking after 1 to 60 minutes.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Does WA Privacy work on Microsoft Edge, Brave, and other browsers?</h3>
+                <p>Yes. WA Privacy is a Manifest V3 Chromium extension that works on Google Chrome, Microsoft Edge, Brave, Opera, and Vivaldi.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Does it support my language automatically?</h3>
+                <p>Yes. WA Privacy includes 66 built-in languages with automatic browser language detection, including English, Indonesian, Portuguese, Spanish, Arabic, Hindi, Turkish, German, French, and RTL support.</p>
+            </div>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 WhatsApp Privacy Extension</p>
-        <p><a href="privacy.html" style="color: #25d366; text-decoration: none; font-weight: bold;">Privacy Policy</a></p>    
+        <p>&copy; 2026 WA Privacy (MIT Open Source)</p>
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="help.html">Help &amp; FAQ</a>
+            <a href="support.html">Support Us</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="https://github.com/Yakunal/wa_privacy_extension" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://github.com/Yakunal/wa_privacy_extension/issues" target="_blank" rel="noopener noreferrer">Report a Bug</a>
+            <a href="https://chromewebstore.google.com/detail/mbbjlemibgmlklcjopkdoocegdgopigf" target="_blank" rel="noopener noreferrer">Chrome Web Store</a>
+        </div>
+        <p class="disclaimer-foot">WA Privacy is an independent open-source project and is not affiliated with, endorsed by, or sponsored by WhatsApp or Meta.</p>
     </footer>
 
     <script>
-        // Two-step pin popup logic
         function goToPinStep2() {
             document.getElementById('pin-step-1').classList.add('hidden');
             document.getElementById('pin-step-2').classList.remove('hidden');
         }
-
         const toggleButton = document.getElementById('theme-toggle');
-        
         const moonSVG = '<svg id="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>';
         const sunSVG = '<svg id="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>';
 
-        const currentTheme = localStorage.getItem('theme');
-        if (currentTheme === 'dark') {
+        if (localStorage.getItem('theme') === 'dark') {
             document.body.classList.add('dark-mode');
-            toggleButton.innerHTML = sunSVG; 
-        } else {
-            toggleButton.innerHTML = moonSVG;
+            toggleButton.innerHTML = sunSVG;
         }
-
         toggleButton.addEventListener('click', () => {
             document.body.classList.toggle('dark-mode');
-            let theme = 'light';
-            
-            if (document.body.classList.contains('dark-mode')) {
-                theme = 'dark';
-                toggleButton.innerHTML = sunSVG; 
-            } else {
-                theme = 'light';
-                toggleButton.innerHTML = moonSVG; 
-            }
-            
+            const theme = document.body.classList.contains('dark-mode') ? 'dark' : 'light';
+            toggleButton.innerHTML = theme === 'dark' ? sunSVG : moonSVG;
             localStorage.setItem('theme', theme);
         });
     </script>

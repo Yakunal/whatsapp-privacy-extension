@@ -4,8 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <title>Help & FAQ - WhatsApp Privacy Extension</title>
-    <meta name="description" content="Get help and technical support for the WhatsApp Privacy Extension.">
+    <title>Help &amp; FAQ - WA Privacy</title>
+    <meta name="description" content="Get help, troubleshooting tips, and GitHub support for WA Privacy (formerly Privacy Extension for WhatsApp Web).">
+    <link rel="canonical" href="https://yakunal.github.io/whatsapp-privacy-extension/help.html">
     
     <style>
         body {
@@ -111,7 +112,8 @@
         <div class="centered-links">
             <a href="index.html">Home</a>
             <a href="support.html">Support Us</a>
-            <a href="help.html">Help & FAQ</a>
+            <a href="help.html">Help &amp; FAQ</a>
+            <a href="https://github.com/Yakunal/wa_privacy_extension" target="_blank" rel="noopener noreferrer">GitHub</a>
         </div>
         <button id="theme-toggle" class="theme-btn" aria-label="Toggle dark mode">
             <svg id="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -122,31 +124,39 @@
 
     <main class="support-container">
         <section class="card">
-            <h1>Help & FAQ</h1>
-            <p style="text-align: center;">Need assistance with the WA Privacy Extension? We've got you covered.</p>
+            <h1>Help &amp; FAQ</h1>
+            <p style="text-align: center;">Need assistance with WA Privacy (formerly Privacy Extension for WhatsApp Web)? We have you covered.</p>
             
             <hr>
             
             <h3>Q: I forgot my WhatsApp Lock password. What do I do?</h3>
-            <p>A: Because your password is securely hashed and stored locally on your own computer, we cannot see it or reset it for you. You will need to remove the extension from Chrome and reinstall it to set a new password.</p>
+            <p>A: Because your password is hashed locally with SHA-256 and stored only on your own computer, we cannot see it or reset it for you. You will need to remove the extension from Chrome and reinstall it to set a new password.</p>
 
             <h3>Q: The blurring isn't working on my screen.</h3>
-            <p>A: Try refreshing your WhatsApp Web tab. If WhatsApp recently updated their layout, the extension might need a minor update to catch up to their changes. Please report this to us via email!</p>
+            <p>A: Try refreshing your WhatsApp Web tab. If WhatsApp recently updated their layout, the extension might need a minor update to match their changes. Please open an issue on <a href="https://github.com/Yakunal/wa_privacy_extension/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a> or email us.</p>
 
             <h3>Q: How do I unblur a message to read it?</h3>
-            <p>A: Simply hover your mouse cursor over the blurred text or image, and it will instantly reveal itself. It will blur again the moment you move your mouse away.</p>
+            <p>A: Simply hover your mouse cursor over the blurred text, photo, Status thumbnail, or name, and it will reveal instantly. It blurs again as soon as you move your mouse away.</p>
+
+            <h3>Q: How do I lock WhatsApp Web with a keyboard shortcut?</h3>
+            <p>A: Enable <strong>Lock WA</strong> in the popup, set a password, then press <strong>Ctrl+Shift+L</strong> anytime (or enable <strong>Lock After Inactivity</strong> for automatic locking).</p>
 
             <hr>
             
-            <h2>Contact the Developer</h2>
-            <p style="text-align: center;">Found a bug, have a feature request, or need further assistance?</p>
-            <p style="text-align: center; font-size: 1.2rem; margin-top: 15px;"><strong>kunalshipsstuff@gmail.com</strong></p>
+            <h2>Contact &amp; Bug Reports</h2>
+            <p style="text-align: center;">Found a bug or have a feature request? Open an issue on <a href="https://github.com/Yakunal/wa_privacy_extension/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a> or send an email:</p>
+            <p style="text-align: center; font-size: 1.15rem; margin-top: 12px;"><strong><a href="mailto:kunalshipsstuff@gmail.com">kunalshipsstuff@gmail.com</a></strong></p>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 WhatsApp Privacy Extension</p>
-        <p><a href="privacy.html" style="color: #25d366; text-decoration: none; font-weight: bold;">Privacy Policy</a></p>
+        <p>&copy; 2026 WA Privacy (MIT Open Source)</p>
+        <p>
+            <a href="index.html" style="color: #25d366; text-decoration: none; font-weight: bold; margin: 0 8px;">Home</a>
+            <a href="privacy.html" style="color: #25d366; text-decoration: none; font-weight: bold; margin: 0 8px;">Privacy Policy</a>
+            <a href="https://github.com/Yakunal/wa_privacy_extension" target="_blank" rel="noopener noreferrer" style="color: #25d366; text-decoration: none; font-weight: bold; margin: 0 8px;">GitHub</a>
+            <a href="https://chromewebstore.google.com/detail/mbbjlemibgmlklcjopkdoocegdgopigf" target="_blank" rel="noopener noreferrer" style="color: #25d366; text-decoration: none; font-weight: bold; margin: 0 8px;">Chrome Web Store</a>
+        </p>
     </footer>
 
     <script>
